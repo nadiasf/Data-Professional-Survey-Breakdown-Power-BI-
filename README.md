@@ -2,6 +2,7 @@
 This Power BI project presents an interactive dashboard built using real survey data from data professionals. It provides insights into key metrics such as salary, country, gender, job title, work-life balance, programming languages, and other survey responses.
 
 The dashboard is designed to help users explore trends, compare data across different demographics, and gain a better understanding of the data profession through clear and interactive visualizations.
+
 --Tools Used--
 
    - Power BI
