@@ -10,7 +10,7 @@ The dashboard is designed to help users explore trends, compare data across diff
 
 --Key Insights--
 
-    -Salary distribution across different job roles
+   - Salary distribution across different job roles
    - Survey respondents by country
    - Gender distribution
    - Work-life balance and job satisfaction
